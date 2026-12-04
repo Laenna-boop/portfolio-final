@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e2ae85">
+  <meta name="description" content="Portfólio de Laenna Cristina, estudante de Design. Projetos de identidade visual, embalagem, editorial, ilustração e UX/UI.">
+  <title>Laenna Cristina | Design</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a class="wordmark" href="#inicio" aria-label="Laenna, início"><img src="MIDIA/logo.png" alt="Laenna"></a>
+      <a href="#projetos">Portfólio</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-flower hero-flower-left" aria-hidden="true" style="--image: url('MIDIA/flor%20conceito%20cria%C3%A7%C3%A3o%20indentidade.png')"></div>
+      <div class="hero-inner">
+        <h1 id="hero-title">Conceito.<br>Criação.<br>Identidade.</h1>
+        <div class="hero-aside">
+          <div class="hero-flower hero-flower-right" aria-hidden="true" style="--image: url('MIDIA/flor%20e%20linha%20.png')"></div>
+          <p class="hero-note">Onde ideias<br>ganham forma.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-wrap" id="projetos" aria-label="Serviços">
+      <div class="service-carousel" data-service-carousel aria-label="Apresentação dos serviços">
+        <article class="service-item" data-service-slide>
+          <div class="service-image image-packaging" role="img" aria-label="Projeto de design de embalagem" style="--image: url('MIDIA/imagem%20embalagem.png')"></div>
+          <div class="service-copy">
+            <h3>Design de embalagem</h3>
+            <p>Criação de embalagens que unem estética, funcionalidade e comunicação, valorizando o produto e sua identidade visual.</p>
+          </div>
+        </article>
+
+        <article class="service-item" data-service-slide hidden>
+          <div class="service-image image-brand" role="img" aria-label="Projeto de criação de marca" style="--image: url('MIDIA/cria%C3%A7%C3%A3o%20de%20marca.png')"></div>
+          <div class="service-copy">
+            <h3>Criação de marca</h3>
+            <p>Desenvolvimento de identidades visuais que traduzem conceitos, valores e personalidade por meio de elementos gráficos.</p>
+          </div>
+        </article>
+
+        <article class="service-item" data-service-slide hidden>
+          <div class="service-image image-editorial" role="img" aria-label="Projeto de design editorial" style="--image: url('MIDIA/desing%20editoral.png')"></div>
+          <div class="service-copy">
+            <h3>Design editorial</h3>
+            <p>Criação e diagramação de materiais editoriais, trabalhando tipografia, composição e hierarquia para tornar a informação mais clara e visualmente atrativa.</p>
+          </div>
+        </article>
+
+        <article class="service-item" data-service-slide hidden>
+          <div class="service-image image-identity" role="img" aria-label="Projeto de identidade visual" style="--image: url('MIDIA/indentidade%20visual%20.png')"></div>
+          <div class="service-copy">
+            <h3>Identidade visual</h3>
+            <p>Construção de sistemas visuais consistentes, combinando cores, tipografia e elementos gráficos para fortalecer a identidade de uma marca.</p>
+          </div>
+        </article>
+
+        <article class="service-item" data-service-slide hidden>
+          <div class="service-image image-illustration" role="img" aria-label="Projeto de ilustração" style="--image: url('MIDIA/ilustra%C3%A7%C3%A3o.png')"></div>
+          <div class="service-copy">
+            <h3>Ilustração</h3>
+            <p>Criação de ilustrações e elementos gráficos que complementam projetos e ajudam a transmitir ideias de maneira visual e expressiva.</p>
+          </div>
+        </article>
+
+        <article class="service-item" data-service-slide hidden>
+          <div class="service-image image-ux" role="img" aria-label="Projeto de UX e UI design" style="--image: url('MIDIA/uxui.png')"></div>
+          <div class="service-copy">
+            <h3>UX/UI design</h3>
+            <p>Desenvolvimento de interfaces digitais que equilibram estética, funcionalidade e usabilidade, proporcionando uma experiência clara e intuitiva.</p>
+          </div>
+        </article>
+
+        <div class="carousel-controls" aria-label="Controles dos serviços">
+          <button type="button" data-service-previous aria-label="Serviço anterior">‹</button>
+          <button type="button" data-service-next aria-label="Próximo serviço">›</button>
+        </div>
+      </div>
+
+      <a class="projects-link" href="projetos.html">Visualizar portfólio <span aria-hidden="true">⟶</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="contact-list" id="contato" aria-label="Informações de contato">
+        <a href="https://www.instagram.com/crislae_" target="_blank" rel="noreferrer"><img class="contact-icon" src="MIDIA/icone%20instagram.png" alt="" aria-hidden="true"><span>@crislae_</span></a>
+        <a href="https://wa.me/5561981494682" target="_blank" rel="noreferrer"><img class="contact-icon" src="MIDIA/icone%20wathasapp.png" alt="" aria-hidden="true"><span>(61) 98149-4682</span></a>
+        <a href="mailto:cristinalaenna@gmail.com"><img class="contact-icon" src="MIDIA/icone%20mail.png" alt="" aria-hidden="true"><span>cristinalaenna@gmail.com</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const carousel = document.querySelector("[data-service-carousel]");
+    const slides = Array.from(carousel.querySelectorAll("[data-service-slide]"));
+    const intervalMs = 5000;
+    let currentIndex = 0;
+    let timerId;
+
+    function showSlide(index) {
+      currentIndex = (index + slides.length) % slides.length;
+      slides.forEach((slide, slideIndex) => {
+        slide.hidden = slideIndex !== currentIndex;
+      });
+    }
+
+    function startTimer() {
+      window.clearInterval(timerId);
+      if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches && !document.hidden) {
+        timerId = window.setInterval(() => showSlide(currentIndex + 1), intervalMs);
+      }
+    }
+
+    carousel.querySelector("[data-service-previous]").addEventListener("click", () => {
+      showSlide(currentIndex - 1);
+      startTimer();
+    });
+
+    carousel.querySelector("[data-service-next]").addEventListener("click", () => {
+      showSlide(currentIndex + 1);
+      startTimer();
+    });
+
+    document.addEventListener("visibilitychange", startTimer);
+    startTimer();
+  </script>
+</body>
+</html>

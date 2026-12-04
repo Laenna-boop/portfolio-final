@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e2ae85">
+  <title>Portfólio | Laenna Cristina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="index.html#inicio">Início</a>
+      <a href="sobre.html">Sobre mim</a>
+      <a class="wordmark" href="index.html#inicio" aria-label="Laenna, início"><img src="MIDIA/logo.png" alt="Laenna"></a>
+      <a href="projetos.html" aria-current="page">Portfólio</a>
+      <a href="index.html#contato">Contato</a>
+    </nav>
+  </header>
+
+  <main class="project-gallery-section section-wrap" id="conteudo" aria-labelledby="projects-title">
+    <div class="section-heading">
+      <span aria-hidden="true"></span>
+      <h1 id="projects-title">Portfólio</h1>
+      <span aria-hidden="true"></span>
+    </div>
+
+    <div class="project-cards">
+      <article class="project-card project-card--fios" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir apresentação: Fios e Formas" data-presentation="MIDIA/fios%20e%20formas@2x.png">
+        <div class="project-cover" role="img" aria-label="Capa do projeto Fios e Formas" style="--image: url('MIDIA/fios%20e%20formas%20.png')"></div>
+        <h2>Fios e Formas</h2>
+      </article>
+      <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir apresentação: Caliandra" data-presentation="MIDIA/caliandra@2x.png">
+        <div class="project-cover" role="img" aria-label="Capa do projeto Caliandra" style="--image: url('MIDIA/cria%C3%A7%C3%A3o%20de%20marca.png')"></div>
+        <h2>Caliandra</h2>
+      </article>
+      <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir apresentação: Coruja Buraqueira" data-presentation="MIDIA/coruja%20buraquieira@2x.png">
+        <div class="project-cover" role="img" aria-label="Capa do projeto Coruja Buraqueira" style="--image: url('MIDIA/indentidade%20visual%20.png')"></div>
+        <h2>Coruja Buraqueira</h2>
+      </article>
+      <article class="project-card" tabindex="0" role="button" aria-haspopup="dialog" aria-label="Abrir apresentação: Yara Doro" data-presentation="MIDIA/yara%20doro%20portfolio.png">
+        <div class="project-cover" role="img" aria-label="Capa do projeto Yara Doro" style="--image: url('MIDIA/caixa%20yara%20doro.png')"></div>
+        <h2>Yara Doro</h2>
+      </article>
+    </div>
+  </main>
+
+  <dialog class="project-presentation" aria-labelledby="presentation-title">
+    <div class="presentation-heading">
+      <h2 id="presentation-title"></h2>
+      <button class="presentation-close" type="button" aria-label="Fechar apresentação">&times;</button>
+    </div>
+    <div class="presentation-scroll">
+      <img class="presentation-image" alt="">
+    </div>
+  </dialog>
+
+  <footer class="site-footer" id="sobre">
+    <div class="footer-inner">
+      <div class="contact-list" id="contato" aria-label="Informações de contato">
+        <a href="https://www.instagram.com/crislae_" target="_blank" rel="noreferrer"><img class="contact-icon" src="MIDIA/icone%20instagram.png" alt="" aria-hidden="true"><span>@crislae_</span></a>
+        <a href="https://wa.me/5561981494682" target="_blank" rel="noreferrer"><img class="contact-icon" src="MIDIA/icone%20wathasapp.png" alt="" aria-hidden="true"><span>(61) 98149-4682</span></a>
+        <a href="mailto:cristinalaenna@gmail.com"><img class="contact-icon" src="MIDIA/icone%20mail.png" alt="" aria-hidden="true"><span>cristinalaenna@gmail.com</span></a>
+      </div>
+    </div>
+  </footer>
+  <script src="projetos.js" defer></script>
+</body>
+</html>
